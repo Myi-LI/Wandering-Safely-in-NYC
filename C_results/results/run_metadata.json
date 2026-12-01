@@ -1,0 +1,31 @@
+{
+  "input_files": {
+    "modeling_streets_v1.gpkg": {
+      "bytes": 3321856,
+      "sha256": "de13b45436f89c52e7eefebc942e343da7652ea82d13f0e3156b131c9ee7e69e"
+    },
+    "b1_b2_time_adjusted_scores.csv": {
+      "bytes": 305322038,
+      "sha256": "8d7b88ce0dbdef5dda6d7e27a12f2a65ffd59473db32db929c55d34760c8b88b"
+    }
+  },
+  "street_count": 11667,
+  "scenario_count": 18,
+  "route_count": 54,
+  "alphas": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "coordinate_conversion": "WGS84 UTM zone 18N inverse Snyder series",
+  "packages": {
+    "pandas": "2.1.4",
+    "numpy": "1.26.4",
+    "networkx": "3.1"
+  }
+}

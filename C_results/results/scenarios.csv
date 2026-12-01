@@ -1,0 +1,19 @@
+scenario_id,od_id,origin_node,destination_node,fold,is_weekend,time_period,detour_cap,weight_scheme
+F3_upper_west_weekend_night,upper_west,42428634,42442480,F3,True,Night (00–05),0.2,violent_equal_0.5_each
+F1_upper_west_weekday_afternoon,upper_west,42428634,42442480,F1,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F1_upper_west_weekend_night,upper_west,42428634,42442480,F1,True,Night (00–05),0.2,violent_equal_0.5_each
+F1_midtown_weekday_afternoon,midtown,42437358,42430371,F1,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F1_midtown_weekend_night,midtown,42437358,42430371,F1,True,Night (00–05),0.2,violent_equal_0.5_each
+F1_downtown_weekday_afternoon,downtown,272195271,42442276,F1,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F1_downtown_weekend_night,downtown,272195271,42442276,F1,True,Night (00–05),0.2,violent_equal_0.5_each
+F2_upper_west_weekday_afternoon,upper_west,42428634,42442480,F2,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F2_upper_west_weekend_night,upper_west,42428634,42442480,F2,True,Night (00–05),0.2,violent_equal_0.5_each
+F2_midtown_weekday_afternoon,midtown,42437358,42430371,F2,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F2_midtown_weekend_night,midtown,42437358,42430371,F2,True,Night (00–05),0.2,violent_equal_0.5_each
+F2_downtown_weekday_afternoon,downtown,272195271,42442276,F2,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F2_downtown_weekend_night,downtown,272195271,42442276,F2,True,Night (00–05),0.2,violent_equal_0.5_each
+F3_upper_west_weekday_afternoon,upper_west,42428634,42442480,F3,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F3_midtown_weekday_afternoon,midtown,42437358,42430371,F3,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F3_midtown_weekend_night,midtown,42437358,42430371,F3,True,Night (00–05),0.2,violent_equal_0.5_each
+F3_downtown_weekday_afternoon,downtown,272195271,42442276,F3,False,Afternoon (12–17),0.2,violent_equal_0.5_each
+F3_downtown_weekend_night,downtown,272195271,42442276,F3,True,Night (00–05),0.2,violent_equal_0.5_each
